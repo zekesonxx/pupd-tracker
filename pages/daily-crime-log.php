@@ -801,7 +801,90 @@ Will be posted soon.
   
     	<section class="content__group">
   					<h3>Monday, November 30, 2026</h3>
-Will be posted soon.
+<table cellpadding="5" cellspacing="3" width="100%">
+<tbody>
+<tr>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="181">Nature</th>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="172">Case Number</th>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="149">Date/Time Occurred</th>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="146">Date/Time Reported</th>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="201">General Location</th>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="191">Disposition&#160;</th>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Battery</td>
+<td style="font-weight: 400;" width="172">2026PU01706</td>
+<td style="font-weight: 400;" width="149">11/25/26 8:41 AM</td>
+<td style="font-weight: 400;" width="146">11/25/26 9:12 AM</td>
+<td style="font-weight: 400;" width="201">Hampton Hall</td>
+<td style="font-weight: 400;" width="191">Nothing Further</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Theft</td>
+<td style="font-weight: 400;" width="172">2026PU01708</td>
+<td style="font-weight: 400;" width="149">11/24/26 12:33 PM</td>
+<td style="font-weight: 400;" width="146">11/25/26 11:35 AM</td>
+<td style="font-weight: 400;" width="201">Krach Center</td>
+<td style="font-weight: 400;" width="191">Under Investigation</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Harassment</td>
+<td style="font-weight: 400;" width="172">2026PU01709</td>
+<td style="font-weight: 400;" width="149">11/24/26 11:00 PM</td>
+<td style="font-weight: 400;" width="146">11/25/26 3:05 PM</td>
+<td style="font-weight: 400;" width="201">Biomedical Engineering</td>
+<td style="font-weight: 400;" width="191">Under Investigation</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Operating Never Receiving License/ Contributing to the Delinquency of a Minor</td>
+<td style="font-weight: 400;" width="172">2026PU01712</td>
+<td style="font-weight: 400;" width="149">11/28/26 12:48 AM</td>
+<td style="font-weight: 400;" width="146">11/28/26 1:00 AM</td>
+<td style="font-weight: 400;" width="201">N Grant St/ Mitch Daniels Blvd</td>
+<td style="font-weight: 400;" width="191">Nothing Further</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Theft-EMPV</td>
+<td style="font-weight: 400;" width="172">2026PU01717</td>
+<td style="font-weight: 400;" width="149">11/28/26 5:00 PM</td>
+<td style="font-weight: 400;" width="146">11/29/26 4:46 AM</td>
+<td style="font-weight: 400;" width="201">200 Blk Gates Rd</td>
+<td style="font-weight: 400;" width="191">Under Investigation</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Drug Law Violation</td>
+<td style="font-weight: 400;" width="172">2026PU01718</td>
+<td style="font-weight: 400;" width="149">11/29/26 6:40 PM</td>
+<td style="font-weight: 400;" width="146">11/29/26 7:07 PM</td>
+<td style="font-weight: 400;" width="201">Meredith Hall</td>
+<td style="font-weight: 400;" width="191">Referred for Internal Disciplinary Review</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Rape</td>
+<td style="font-weight: 400;" width="172">2026PU01719</td>
+<td style="font-weight: 400;" width="149">10/31/26 5:00 PM</td>
+<td style="font-weight: 400;" width="146">11/29/26 10:02 PM</td>
+<td style="font-weight: 400;" width="201">1200 Blk 1st St</td>
+<td style="font-weight: 400;" width="191">Under Investigation</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Theft-Bike</td>
+<td style="font-weight: 400;" width="172">2026PU01720</td>
+<td style="font-weight: 400;" width="149">9/30/26 6:00 AM</td>
+<td style="font-weight: 400;" width="146">11/30/26 12:37 AM</td>
+<td style="font-weight: 400;" width="201">Wilmeth Active Learning Center</td>
+<td style="font-weight: 400;" width="191">Under Investigation</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Reckless Driver</td>
+<td style="font-weight: 400;" width="172">CAD# 2026-191082</td>
+<td style="font-weight: 400;" width="149">11/25/26 7:20 AM</td>
+<td style="font-weight: 400;" width="146">11/25/26 7:20 AM</td>
+<td style="font-weight: 400;" width="201">Airport Rd/ US 231</td>
+<td style="font-weight: 400;" width="191">Nothing Further</td>
+</tr>
+</tbody>
+</table>
 		</section>
 	
           <div class="clearfix"></div>
@@ -1384,7 +1467,7 @@ Will be posted soon.
 
 <section class="footer__contact">
     <article class="footer__contact--list">
-        <p><em>Last modified: <span>November 25, 2026</span></em></p>
+        <p><em>Last modified: <span>November 30, 2026</span></em></p>
         <p>Purdue University, 610 Purdue Mall, West Lafayette, IN, 47907, 765-494-4600</p> 
 		<p><a href="https://www.purdue.edu/purdue/disclaimer.php" target="_blank">&copy; 2026 Purdue University</a> | <a href="https://www.purdue.edu/purdue/ea_eou_statement.php" target="_blank">An equal access/equal opportunity university</a> | <a href="https://www.purdue.edu/purdue/about/integrity_statement.php" target="_blank">Integrity Statement</a> | <a href="https://www.purdue.edu/securepurdue/security-programs/copyright-policies/reporting-alleged-copyright-infringement.php" target="_blank">Copyright Complaints</a> | <a href="https://www.purdue.edu/brand/" target="_blank">Brand Toolkit</a> | <a href="mailto:police@purdue.edu" rel="noopener" target="_blank">Maintained by Purdue University Police Department</a></p>
         
