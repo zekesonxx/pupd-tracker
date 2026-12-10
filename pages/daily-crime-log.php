@@ -715,7 +715,68 @@ Will be posted soon.
   
     	<section class="content__group">
   					<h3>Wednesday, December 9, 2026</h3>
-<div ccp_infra_copy_id="919d6cf1-b96b-43a7-94cf-9b1cad261257" ccp_infra_timestamp="1783537113134" ccp_infra_user_hash="2268918294" ccp_infra_version="3" data-ccp-timestamp="1783537113134">Will be posted soon.</div>
+<div ccp_infra_copy_id="919d6cf1-b96b-43a7-94cf-9b1cad261257" ccp_infra_timestamp="1783537113134" ccp_infra_user_hash="2268918294" ccp_infra_version="3" data-ccp-timestamp="1783537113134">
+<table cellpadding="5" cellspacing="3" width="100%">
+<tbody>
+<tr>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="181">Nature</th>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="172">Case Number</th>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="149">Date/Time Occurred</th>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="151">Date/Time Reported</th>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="201">General Location</th>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="191">Disposition&#160;</th>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Theft</td>
+<td style="font-weight: 400;" width="172">2026PU01782</td>
+<td style="font-weight: 400;" width="149">11/25/26 1:42 PM</td>
+<td style="font-weight: 400;" width="151">12/8/26 12:46 PM</td>
+<td style="font-weight: 400;" width="201">Harrison Hall</td>
+<td style="font-weight: 400;" width="191">Under Investigation</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Theft</td>
+<td style="font-weight: 400;" width="172">2026PU01783</td>
+<td style="font-weight: 400;" width="149">12/8/26 1:42 PM</td>
+<td style="font-weight: 400;" width="151">12/8/26 2:03 PM</td>
+<td style="font-weight: 400;" width="201">400 Blk S University St</td>
+<td style="font-weight: 400;" width="191">Under Investigation</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Theft-Bike</td>
+<td style="font-weight: 400;" width="172">2026PU01785</td>
+<td style="font-weight: 400;" width="149">12/5/26 10:02 PM</td>
+<td style="font-weight: 400;" width="151">12/9/26 12:18 AM</td>
+<td style="font-weight: 400;" width="201">Wilmeth Active Learning Center</td>
+<td style="font-weight: 400;" width="191">Under Investigation</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Confinement/<br/>Intimidation/ Resisting<br/>Law Enforcement</td>
+<td style="font-weight: 400;" width="172">2026PU01786</td>
+<td style="font-weight: 400;" width="149">12/9/26 12:09 AM</td>
+<td style="font-weight: 400;" width="151">12/9/26 12:55 AM</td>
+<td style="font-weight: 400;" width="201">Northwestern Garage</td>
+<td style="font-weight: 400;" width="191">Arrest Made</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Residential Entry/<br/>Minor Consumption</td>
+<td style="font-weight: 400;" width="172">2026PU01787</td>
+<td style="font-weight: 400;" width="149">12/9/26 2:45 AM</td>
+<td style="font-weight: 400;" width="151">12/9/26 3:01 AM</td>
+<td style="font-weight: 400;" width="201">McCutcheon Hall</td>
+<td style="font-weight: 400;" width="191">Referred for Internal<br/>Disciplinary Review</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Fondling</td>
+<td style="font-weight: 400;" width="172">CSA</td>
+<td style="font-weight: 400;" width="149">9/12/2026 Unknown Time</td>
+<td style="font-weight: 400;" width="151">9/15/2026 Unknown Time</td>
+<td style="font-weight: 400;" width="201">Unknown University Residence</td>
+<td style="font-weight: 400;" width="191">Nothing Further</td>
+</tr>
+</tbody>
+</table>
+</div>
 <style><!--
 table
 	{mso-displayed-decimal-separator:"\.";
@@ -1630,7 +1691,7 @@ td
 
 <section class="footer__contact">
     <article class="footer__contact--list">
-        <p><em>Last modified: <span>December 8, 2026</span></em></p>
+        <p><em>Last modified: <span>December 9, 2026</span></em></p>
         <p>Purdue University, 610 Purdue Mall, West Lafayette, IN, 47907, 765-494-4600</p> 
 		<p><a href="https://www.purdue.edu/purdue/disclaimer.php" target="_blank">&copy; 2026 Purdue University</a> | <a href="https://www.purdue.edu/purdue/ea_eou_statement.php" target="_blank">An equal access/equal opportunity university</a> | <a href="https://www.purdue.edu/purdue/about/integrity_statement.php" target="_blank">Integrity Statement</a> | <a href="https://www.purdue.edu/securepurdue/security-programs/copyright-policies/reporting-alleged-copyright-infringement.php" target="_blank">Copyright Complaints</a> | <a href="https://www.purdue.edu/brand/" target="_blank">Brand Toolkit</a> | <a href="mailto:police@purdue.edu" rel="noopener" target="_blank">Maintained by Purdue University Police Department</a></p>
         
