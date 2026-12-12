@@ -18,7 +18,7 @@
 		
 		
 		<title>
-			120726 Daily Crime Log - 
+			121426 Daily Crime Log - 
 			 Police Department -  Purdue University
 		</title>
 		<link href="https://www.purdue.edu/purdue/images/favicon.ico" rel="shortcut icon"/>
@@ -700,134 +700,22 @@
           <div class="clearfix"></div>
   
     	<section class="content__group">
-  					<h3>Friday, December 11, 2026</h3>
-<p>Will be posted soon.</p>
+  					<h3>Friday, December 18, 2026</h3>
+Will be posted soon.
 		</section>
 	
           <div class="clearfix"></div>
   
     	<section class="content__group">
-  					<h3>Thursday, December 10, 2026</h3>
-<table cellpadding="5" cellspacing="3" width="100%">
-<tbody>
-<tr>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="181">Nature</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="172">Case Number</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="149">Date/Time Occurred</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="151">Date/Time Reported</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="201">General Location</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="191">Disposition&#160;</th>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Sex Offense</td>
-<td style="font-weight: 400;" width="172">2026PU01788</td>
-<td style="font-weight: 400;" width="149">12/8/26 2:36 PM</td>
-<td style="font-weight: 400;" width="151">12/9/26 8:25 PM</td>
-<td style="font-weight: 400;" width="201">1200 Blk&#160; 1st St</td>
-<td style="font-weight: 400;" width="191">Under Investigation</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Criminal Mischief</td>
-<td style="font-weight: 400;" width="172">2026PU01789</td>
-<td style="font-weight: 400;" width="149">12/8/26 7:40 PM</td>
-<td style="font-weight: 400;" width="151">12/9/26 8:17 PM</td>
-<td style="font-weight: 400;" width="201">CoRec</td>
-<td style="font-weight: 400;" width="191">Under Investigation</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Theft-Bike</td>
-<td style="font-weight: 400;" width="172">2026PU01790</td>
-<td style="font-weight: 400;" width="149">12/9/26 7:42 PM</td>
-<td style="font-weight: 400;" width="151">12/9/26 10:39 PM</td>
-<td style="font-weight: 400;" width="201">South Hall</td>
-<td style="font-weight: 400;" width="191">Unfounded</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Theft</td>
-<td style="font-weight: 400;" width="172">2026PU01791</td>
-<td style="font-weight: 400;" width="149">12/9/26 6:00 PM</td>
-<td style="font-weight: 400;" width="151">12/9/26 11:47 PM</td>
-<td style="font-weight: 400;" width="201">Wilmeth Active Learning Center</td>
-<td style="font-weight: 400;" width="191">Unfounded</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Theft</td>
-<td style="font-weight: 400;" width="172">2026PU01793</td>
-<td style="font-weight: 400;" width="149">12/9/26 8:50 PM</td>
-<td style="font-weight: 400;" width="151">12/10/26 12:47 AM</td>
-<td style="font-weight: 400;" width="201">CoRec</td>
-<td style="font-weight: 400;" width="191">Under Investigation</td>
-</tr>
-</tbody>
-</table>
+  					<h3>Thursday, December 17, 2026</h3>
+Will be posted soon.
 		</section>
 	
           <div class="clearfix"></div>
   
     	<section class="content__group">
-  					<h3>Wednesday, December 9, 2026</h3>
-<div ccp_infra_copy_id="919d6cf1-b96b-43a7-94cf-9b1cad261257" ccp_infra_timestamp="1783537113134" ccp_infra_user_hash="2268918294" ccp_infra_version="3" data-ccp-timestamp="1783537113134">
-<table cellpadding="5" cellspacing="3" width="100%">
-<tbody>
-<tr>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="181">Nature</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="172">Case Number</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="149">Date/Time Occurred</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="151">Date/Time Reported</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="201">General Location</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="191">Disposition&#160;</th>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Theft</td>
-<td style="font-weight: 400;" width="172">2026PU01782</td>
-<td style="font-weight: 400;" width="149">11/25/26 1:42 PM</td>
-<td style="font-weight: 400;" width="151">12/8/26 12:46 PM</td>
-<td style="font-weight: 400;" width="201">Harrison Hall</td>
-<td style="font-weight: 400;" width="191">Under Investigation</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Theft</td>
-<td style="font-weight: 400;" width="172">2026PU01783</td>
-<td style="font-weight: 400;" width="149">12/8/26 1:42 PM</td>
-<td style="font-weight: 400;" width="151">12/8/26 2:03 PM</td>
-<td style="font-weight: 400;" width="201">400 Blk S University St</td>
-<td style="font-weight: 400;" width="191">Under Investigation</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Theft-Bike</td>
-<td style="font-weight: 400;" width="172">2026PU01785</td>
-<td style="font-weight: 400;" width="149">12/5/26 10:02 PM</td>
-<td style="font-weight: 400;" width="151">12/9/26 12:18 AM</td>
-<td style="font-weight: 400;" width="201">Wilmeth Active Learning Center</td>
-<td style="font-weight: 400;" width="191">Under Investigation</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Confinement/<br/>Intimidation/ Resisting<br/>Law Enforcement</td>
-<td style="font-weight: 400;" width="172">2026PU01786</td>
-<td style="font-weight: 400;" width="149">12/9/26 12:09 AM</td>
-<td style="font-weight: 400;" width="151">12/9/26 12:55 AM</td>
-<td style="font-weight: 400;" width="201">Northwestern Garage</td>
-<td style="font-weight: 400;" width="191">Arrest Made</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Residential Entry/<br/>Minor Consumption</td>
-<td style="font-weight: 400;" width="172">2026PU01787</td>
-<td style="font-weight: 400;" width="149">12/9/26 2:45 AM</td>
-<td style="font-weight: 400;" width="151">12/9/26 3:01 AM</td>
-<td style="font-weight: 400;" width="201">McCutcheon Hall</td>
-<td style="font-weight: 400;" width="191">Referred for Internal<br/>Disciplinary Review</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Fondling</td>
-<td style="font-weight: 400;" width="172">CSA</td>
-<td style="font-weight: 400;" width="149">9/12/2026 Unknown Time</td>
-<td style="font-weight: 400;" width="151">9/15/2026 Unknown Time</td>
-<td style="font-weight: 400;" width="201">Unknown University Residence</td>
-<td style="font-weight: 400;" width="191">Nothing Further</td>
-</tr>
-</tbody>
-</table>
-</div>
+  					<h3>Wednesday, December 16, 2026</h3>
+<div ccp_infra_copy_id="919d6cf1-b96b-43a7-94cf-9b1cad261257" ccp_infra_timestamp="1783537113134" ccp_infra_user_hash="2268918294" ccp_infra_version="3" data-ccp-timestamp="1783537113134">Will be posted soon.</div>
 <style><!--
 table
 	{mso-displayed-decimal-separator:"\.";
@@ -905,261 +793,15 @@ td
           <div class="clearfix"></div>
   
     	<section class="content__group">
-  					<h3>Tuesday, December 8, 2026</h3>
-<table cellpadding="5" cellspacing="3" width="100%">
-<tbody>
-<tr>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="181">Nature</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="172">Case Number</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="149">Date/Time Occurred</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="151">Date/Time Reported</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="201">General Location</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="191">Disposition&#160;</th>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Theft</td>
-<td style="font-weight: 400;" width="172">2026PU01772</td>
-<td style="font-weight: 400;" width="149">11/6/26 6:00 PM</td>
-<td style="font-weight: 400;" width="151">12/7/26 11:24 AM</td>
-<td style="font-weight: 400;" width="201">Electrical Engineering Building</td>
-<td style="font-weight: 400;" width="191">Under Investigation</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Sexual Assault</td>
-<td style="font-weight: 400;" width="172">2026PU01774</td>
-<td style="font-weight: 400;" width="149">Spring 2026 Unknown Date &amp; Time</td>
-<td style="font-weight: 400;" width="151">12/7/26 1:47 PM</td>
-<td style="font-weight: 400;" width="201">Unknown Location</td>
-<td style="font-weight: 400;" width="191">Nothing Further</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Theft</td>
-<td style="font-weight: 400;" width="172">2026PU01775</td>
-<td style="font-weight: 400;" width="149">12/3/26 6:30 PM</td>
-<td style="font-weight: 400;" width="151">12/7/26 2:48 PM</td>
-<td style="font-weight: 400;" width="201">Chi Omega</td>
-<td style="font-weight: 400;" width="191">Under Investigation</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Theft</td>
-<td style="font-weight: 400;" width="172">2026PU01778</td>
-<td style="font-weight: 400;" width="149">12/6/26 11:10 AM</td>
-<td style="font-weight: 400;" width="151">12/8/26 12:28 AM</td>
-<td style="font-weight: 400;" width="201">Honors College North</td>
-<td style="font-weight: 400;" width="191">Unfounded</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Drug Law Violation</td>
-<td style="font-weight: 400;" width="172">2026PU01780</td>
-<td style="font-weight: 400;" width="149">12/8/26 4:06 AM</td>
-<td style="font-weight: 400;" width="151">12/8/26 5:03 AM</td>
-<td style="font-weight: 400;" width="201">South Hall</td>
-<td style="font-weight: 400;" width="191">Nothing Further</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Theft</td>
-<td style="font-weight: 400;" width="172">CAD# 2026-197780</td>
-<td style="font-weight: 400;" width="149">12/7/26 8:51 AM</td>
-<td style="font-weight: 400;" width="151">12/7/26 8:51 AM</td>
-<td style="font-weight: 400;" width="201">Chi Omega Chi</td>
-<td style="font-weight: 400;" width="191">Nothing Further</td>
-</tr>
-</tbody>
-</table>
+  					<h3>Tuesday, December 15, 2026</h3>
+Will be posted soon.
 		</section>
 	
           <div class="clearfix"></div>
   
     	<section class="content__group">
-  					<h3>Monday, December 7, 2026</h3>
-<table cellpadding="5" cellspacing="3" width="100%">
-<tbody>
-<tr>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="181">Nature</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="172">Case Number</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="149">Date/Time Occurred</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="151">Date/Time Reported</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="201">General Location</th>
-<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="191">Disposition&#160;</th>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Fraud</td>
-<td style="font-weight: 400;" width="172">2026PU01727</td>
-<td style="font-weight: 400;" width="149">11/25/26 9:55 AM</td>
-<td style="font-weight: 400;" width="151">11/25/26 9:55 AM</td>
-<td style="font-weight: 400;" width="201">Hovde Hall</td>
-<td style="font-weight: 400;" width="191">Under Investigation</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Theft</td>
-<td style="font-weight: 400;" width="172">2026PU01729</td>
-<td style="font-weight: 400;" width="149">11/27/26 11:30 AM</td>
-<td style="font-weight: 400;" width="151">12/1/26 4:38 PM</td>
-<td style="font-weight: 400;" width="201">Hawkins Hall</td>
-<td style="font-weight: 400;" width="191">Under Investigation</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Fraud</td>
-<td style="font-weight: 400;" width="172">2026PU01750</td>
-<td style="font-weight: 400;" width="149">12/3/26 12:04 PM</td>
-<td style="font-weight: 400;" width="151">12/4/26 1:19 PM</td>
-<td style="font-weight: 400;" width="201">Purdue West</td>
-<td style="font-weight: 400;" width="191">Under Investigation</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Trespass</td>
-<td style="font-weight: 400;" width="172">2026PU01751</td>
-<td style="font-weight: 400;" width="149">12/4/26 7:33 PM</td>
-<td style="font-weight: 400;" width="151">12/4/26 8:12 PM</td>
-<td style="font-weight: 400;" width="201">Contractor Overflow Lot</td>
-<td style="font-weight: 400;" width="191">Nothing Further</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Minor Consumption</td>
-<td style="font-weight: 400;" width="172">2026PU01752</td>
-<td style="font-weight: 400;" width="149">12/5/26 12:07 AM</td>
-<td style="font-weight: 400;" width="151">12/5/26 12:26 AM</td>
-<td style="font-weight: 400;" width="201">Cary Quadrangle</td>
-<td style="font-weight: 400;" width="191">Referred for Internal Disciplinary Review</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Drug Law Violation</td>
-<td style="font-weight: 400;" width="172">2026PU01753</td>
-<td style="font-weight: 400;" width="149">12/5/26 12:06 AM</td>
-<td style="font-weight: 400;" width="151">12/5/26 12:47 AM</td>
-<td style="font-weight: 400;" width="201">Earhart Hall</td>
-<td style="font-weight: 400;" width="191">Unfounded</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Minor Consumption</td>
-<td style="font-weight: 400;" width="172">2026PU01754</td>
-<td style="font-weight: 400;" width="149">12/5/26 1:02 AM</td>
-<td style="font-weight: 400;" width="151">12/5/26 1:21 AM</td>
-<td style="font-weight: 400;" width="201">Harrison Hall</td>
-<td style="font-weight: 400;" width="191">Referred for Internal Disciplinary Review</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Minor Consumption</td>
-<td style="font-weight: 400;" width="172">2026PU01755</td>
-<td style="font-weight: 400;" width="149">12/5/26 1:45 AM</td>
-<td style="font-weight: 400;" width="151">12/5/26 2:34 AM</td>
-<td style="font-weight: 400;" width="201">Cary Quadrangle</td>
-<td style="font-weight: 400;" width="191">Referred for Internal Disciplinary Review</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Minor Consumption</td>
-<td style="font-weight: 400;" width="172">2026PU01756</td>
-<td style="font-weight: 400;" width="149">12/5/26 4:34 AM</td>
-<td style="font-weight: 400;" width="151">12/5/26 4:55 AM</td>
-<td style="font-weight: 400;" width="201">Meredith South</td>
-<td style="font-weight: 400;" width="191">Referred for Internal Disciplinary Review</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Theft</td>
-<td style="font-weight: 400;" width="172">2026PU01757</td>
-<td style="font-weight: 400;" width="149">12/5/26 8:50 AM</td>
-<td style="font-weight: 400;" width="151">12/5/26 1:04 PM</td>
-<td style="font-weight: 400;" width="201">900 Blk John R Wooden Dr</td>
-<td style="font-weight: 400;" width="191">Under Investigation</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Criminal Vandalism/ Theft</td>
-<td style="font-weight: 400;" width="172">2026PU01758</td>
-<td style="font-weight: 400;" width="149">12/5/26 12:15 AM</td>
-<td style="font-weight: 400;" width="151">12/5/26 1:52 PM</td>
-<td style="font-weight: 400;" width="201">Shreve Hall</td>
-<td style="font-weight: 400;" width="191">Pending Prosecutor Review</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Criminal Vandalism</td>
-<td style="font-weight: 400;" width="172">2026PU01759</td>
-<td style="font-weight: 400;" width="149">12/5/26 12:25 AM</td>
-<td style="font-weight: 400;" width="151">12/5/26 2:43 PM</td>
-<td style="font-weight: 400;" width="201">McCutcheon Hall</td>
-<td style="font-weight: 400;" width="191">Referred for Internal Disciplinary Review</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Driving Never Receiving License</td>
-<td style="font-weight: 400;" width="172">2026PU01760</td>
-<td style="font-weight: 400;" width="149">12/5/26 9:29 PM</td>
-<td style="font-weight: 400;" width="151">12/5/26 10:06 PM</td>
-<td style="font-weight: 400;" width="201">South Grant Street &amp; West Wood Street West Lafayette</td>
-<td style="font-weight: 400;" width="191">Arrest Made</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Hit &amp; Run</td>
-<td style="font-weight: 400;" width="172">2026PU01761</td>
-<td style="font-weight: 400;" width="149">12/6/26 1:16 AM</td>
-<td style="font-weight: 400;" width="151">12/6/26 2:15 AM</td>
-<td style="font-weight: 400;" width="201">1300 Blk 3rd St</td>
-<td style="font-weight: 400;" width="191">Under Investigation</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Battery</td>
-<td style="font-weight: 400;" width="172">2026PU01762</td>
-<td style="font-weight: 400;" width="149">12/6/26 12:53 AM</td>
-<td style="font-weight: 400;" width="151">12/6/26 2:17 AM</td>
-<td style="font-weight: 400;" width="201">525 North Martin Jischke Drive West Lafayette</td>
-<td style="font-weight: 400;" width="191">Pendign Prosecutor Review</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Battery</td>
-<td style="font-weight: 400;" width="172">2026PU01763</td>
-<td style="font-weight: 400;" width="149">12/6/26 1:13 AM</td>
-<td style="font-weight: 400;" width="151">12/6/26 2:22 AM</td>
-<td style="font-weight: 400;" width="201">Hilltop Apts</td>
-<td style="font-weight: 400;" width="191">Arrest Made</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Battery</td>
-<td style="font-weight: 400;" width="172">2026PU01764</td>
-<td style="font-weight: 400;" width="149">12/6/26 12:30 AM</td>
-<td style="font-weight: 400;" width="151">12/6/26 2:28 AM</td>
-<td style="font-weight: 400;" width="201">N Martin Jischke Dr/ W Stadium Ave</td>
-<td style="font-weight: 400;" width="191">Pendign Prosecutor Review</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Criminal Vandalism</td>
-<td style="font-weight: 400;" width="172">2026PU01766</td>
-<td style="font-weight: 400;" width="149">12/5/26 12:00 PM</td>
-<td style="font-weight: 400;" width="151">12/6/26 12:57 PM</td>
-<td style="font-weight: 400;" width="201">Alpha Gamma Rho</td>
-<td style="font-weight: 400;" width="191">Under Investigation</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Drug Law Violation</td>
-<td style="font-weight: 400;" width="172">2026PU01767</td>
-<td style="font-weight: 400;" width="149">12/6/26 4:13 PM</td>
-<td style="font-weight: 400;" width="151">12/6/26 4:54 PM</td>
-<td style="font-weight: 400;" width="201">McCutcheon Hall</td>
-<td style="font-weight: 400;" width="191">Arrest Made</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Theft</td>
-<td style="font-weight: 400;" width="172">2026PU01768</td>
-<td style="font-weight: 400;" width="149">12/6/26 6:33 PM</td>
-<td style="font-weight: 400;" width="151">12/6/26 7:30 PM</td>
-<td style="font-weight: 400;" width="201">Hawkins Hall</td>
-<td style="font-weight: 400;" width="191">Arrest Made</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">Drug Law Violation</td>
-<td style="font-weight: 400;" width="172">2026PU01769</td>
-<td style="font-weight: 400;" width="149">12/6/26 11:00 PM</td>
-<td style="font-weight: 400;" width="151">12/6/26 11:06 PM</td>
-<td style="font-weight: 400;" width="201">Wood St Garage</td>
-<td style="font-weight: 400;" width="191">Arrest Made</td>
-</tr>
-<tr>
-<td style="font-weight: 400;" width="181">False Informing</td>
-<td style="font-weight: 400;" width="172">2026PU01770</td>
-<td style="font-weight: 400;" width="149">12/7/26 5:03 AM</td>
-<td style="font-weight: 400;" width="151">12/7/26 5:16 AM</td>
-<td style="font-weight: 400;" width="201">South Hall</td>
-<td style="font-weight: 400;" width="191">Under Investigation</td>
-</tr>
-</tbody>
-</table>
+  					<h3>Monday, December 14, 2026</h3>
+Will be posted soon.
 		</section>
 	
           <div class="clearfix"></div>
@@ -1742,7 +1384,7 @@ td
 
 <section class="footer__contact">
     <article class="footer__contact--list">
-        <p><em>Last modified: <span>December 10, 2026</span></em></p>
+        <p><em>Last modified: <span>December 11, 2026</span></em></p>
         <p>Purdue University, 610 Purdue Mall, West Lafayette, IN, 47907, 765-494-4600</p> 
 		<p><a href="https://www.purdue.edu/purdue/disclaimer.php" target="_blank">&copy; 2026 Purdue University</a> | <a href="https://www.purdue.edu/purdue/ea_eou_statement.php" target="_blank">An equal access/equal opportunity university</a> | <a href="https://www.purdue.edu/purdue/about/integrity_statement.php" target="_blank">Integrity Statement</a> | <a href="https://www.purdue.edu/securepurdue/security-programs/copyright-policies/reporting-alleged-copyright-infringement.php" target="_blank">Copyright Complaints</a> | <a href="https://www.purdue.edu/brand/" target="_blank">Brand Toolkit</a> | <a href="mailto:police@purdue.edu" rel="noopener" target="_blank">Maintained by Purdue University Police Department</a></p>
         
