@@ -801,7 +801,82 @@ Will be posted soon.
   
     	<section class="content__group">
   					<h3>Monday, December 14, 2026</h3>
-Will be posted soon.
+<table cellpadding="5" cellspacing="3" width="100%">
+<tbody>
+<tr>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="181">Nature</th>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="172">Case Number</th>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="149">Date/Time Occurred</th>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="151">Date/Time Reported</th>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="201">General Location</th>
+<th scope="col" style="font-weight: 400; text-align: left; vertical-align: middle;" width="191">Disposition&#160;</th>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Criminal Mischief</td>
+<td style="font-weight: 400;" width="172">2026PU01798</td>
+<td style="font-weight: 400;" width="149">11/2/26 12:44 PM</td>
+<td style="font-weight: 400;" width="151">12/11/26 12:59 PM</td>
+<td style="font-weight: 400;" width="201">100 Blk N Grant St</td>
+<td style="font-weight: 400;" width="191">Under Investigation</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Trespass</td>
+<td style="font-weight: 400;" width="172">2026PU01800</td>
+<td style="font-weight: 400;" width="149">12/11/26 3:58 PM</td>
+<td style="font-weight: 400;" width="151">12/11/26 4:21 PM</td>
+<td style="font-weight: 400;" width="201">Material Science and Electrical Engineering Building</td>
+<td style="font-weight: 400;" width="191">Arrest Made</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Drug Law Violation</td>
+<td style="font-weight: 400;" width="172">2026PU01802</td>
+<td style="font-weight: 400;" width="149">12/11/26 11:04 PM</td>
+<td style="font-weight: 400;" width="151">12/11/26 11:14 PM</td>
+<td style="font-weight: 400;" width="201">McCutcheon Parking Garage</td>
+<td style="font-weight: 400;" width="191">Arrest Made</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Minor Consumption</td>
+<td style="font-weight: 400;" width="172">2026PU01806</td>
+<td style="font-weight: 400;" width="149">12/12/26 12:45 AM</td>
+<td style="font-weight: 400;" width="151">12/12/26 1:01 AM</td>
+<td style="font-weight: 400;" width="201">South Hall</td>
+<td style="font-weight: 400;" width="191">Referred for Internal Disciplinary Review</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Minor Consumption</td>
+<td style="font-weight: 400;" width="172">2026PU01807</td>
+<td style="font-weight: 400;" width="149">12/12/26 4:52 AM</td>
+<td style="font-weight: 400;" width="151">12/12/26 5:13 AM</td>
+<td style="font-weight: 400;" width="201">Hawkins Hall</td>
+<td style="font-weight: 400;" width="191">Referred for Internal Disciplinary Review</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Criminal Mischief/ Theft</td>
+<td style="font-weight: 400;" width="172">2026PU01812</td>
+<td style="font-weight: 400;" width="149">12/13/26 7:45 PM</td>
+<td style="font-weight: 400;" width="151">12/13/26 8:40 PM</td>
+<td style="font-weight: 400;" width="201">Earhart Hall</td>
+<td style="font-weight: 400;" width="191">Under Investigation</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Operating While Intoxicated</td>
+<td style="font-weight: 400;" width="172">2026PU01813</td>
+<td style="font-weight: 400;" width="149">12/13/26 9:50 PM</td>
+<td style="font-weight: 400;" width="151">12/13/26 10:29 PM</td>
+<td style="font-weight: 400;" width="201">1200 Blk Cherry Ln</td>
+<td style="font-weight: 400;" width="191">Arrest Made</td>
+</tr>
+<tr>
+<td style="font-weight: 400;" width="181">Rape</td>
+<td style="font-weight: 400;" width="172">CAD# 2026-198597</td>
+<td style="font-weight: 400;" width="149">12/3/26 Unknown Time</td>
+<td style="font-weight: 400;" width="151">12/8/26 12:01 PM</td>
+<td style="font-weight: 400;" width="201">700 Blk Northwestern Ave</td>
+<td style="font-weight: 400;" width="191">Documented in WLPD 2026WL02939</td>
+</tr>
+</tbody>
+</table>
 		</section>
 	
           <div class="clearfix"></div>
@@ -1384,7 +1459,7 @@ Will be posted soon.
 
 <section class="footer__contact">
     <article class="footer__contact--list">
-        <p><em>Last modified: <span>December 11, 2026</span></em></p>
+        <p><em>Last modified: <span>December 14, 2026</span></em></p>
         <p>Purdue University, 610 Purdue Mall, West Lafayette, IN, 47907, 765-494-4600</p> 
 		<p><a href="https://www.purdue.edu/purdue/disclaimer.php" target="_blank">&copy; 2026 Purdue University</a> | <a href="https://www.purdue.edu/purdue/ea_eou_statement.php" target="_blank">An equal access/equal opportunity university</a> | <a href="https://www.purdue.edu/purdue/about/integrity_statement.php" target="_blank">Integrity Statement</a> | <a href="https://www.purdue.edu/securepurdue/security-programs/copyright-policies/reporting-alleged-copyright-infringement.php" target="_blank">Copyright Complaints</a> | <a href="https://www.purdue.edu/brand/" target="_blank">Brand Toolkit</a> | <a href="mailto:police@purdue.edu" rel="noopener" target="_blank">Maintained by Purdue University Police Department</a></p>
         
