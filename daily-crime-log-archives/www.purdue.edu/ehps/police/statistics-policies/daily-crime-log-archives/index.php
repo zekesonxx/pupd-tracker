@@ -458,7 +458,7 @@ var MyAjax = {"ajaxurl":"https://www.purdue.edu/operations/police/wp-admin/admin
 						<div class="column is-one-quarter-desktop is-full-tablet">
 							<div class="footer__links"><h2>
 		            <span class="footer-link-label">EXPLORE</span>
-					<button class="accordion__heading accordion__heading--footer" aria-expanded="true" aria-disabled="true" id="accordion6b23f267e5b71id" aria-controls="sect6b23f267e5b71">EXPLORE
+					<button class="accordion__heading accordion__heading--footer" aria-expanded="true" aria-disabled="true" id="accordion6b2413442c3e3id" aria-controls="sect6b2413442c3e3">EXPLORE
 					<svg aria-hidden="true" class="accordion__icon accordion__icon__plus" width="52px" height="52px" viewBox="0 0 52 52" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 						<title>plus_icon</title>
 						<g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
@@ -470,11 +470,11 @@ var MyAjax = {"ajaxurl":"https://www.purdue.edu/operations/police/wp-admin/admin
 						</g>
 					</svg>
 					</button>
-				</h2><ul class="accordion__content--footer" id="sect6b23f267e5b71" aria-labelledby="accordion6b23f267e5b71id"><li><a href="https://www.purdue.edu/campus-map/">West Lafayette Map</a></li><li><a href="https://www.purdue.edu/purdue/careers/index.php">Careers</a></li><li><a href="https://www.purdue.edu/hr/CHL/">Center for Healthy Living</a></li><li><a href="https://www.purdue.edu/home/colleges_schools/">Colleges and Schools</a></li><li><a href="https://www.purdue.edu/directory/">Directory</a></li><li><a href="https://www.purdue.edu/purdue/commercialization/index.php">Entrepreneurship and Commercialization</a></li><li><a href="https://www.purdue.edu/hr/">Human Resources</a></li><li><a href="https://www.lib.purdue.edu/">Libraries</a></li></ul></div>						</div>
+				</h2><ul class="accordion__content--footer" id="sect6b2413442c3e3" aria-labelledby="accordion6b2413442c3e3id"><li><a href="https://www.purdue.edu/campus-map/">West Lafayette Map</a></li><li><a href="https://www.purdue.edu/purdue/careers/index.php">Careers</a></li><li><a href="https://www.purdue.edu/hr/CHL/">Center for Healthy Living</a></li><li><a href="https://www.purdue.edu/home/colleges_schools/">Colleges and Schools</a></li><li><a href="https://www.purdue.edu/directory/">Directory</a></li><li><a href="https://www.purdue.edu/purdue/commercialization/index.php">Entrepreneurship and Commercialization</a></li><li><a href="https://www.purdue.edu/hr/">Human Resources</a></li><li><a href="https://www.lib.purdue.edu/">Libraries</a></li></ul></div>						</div>
 						<div class="column is-one-quarter-desktop is-full-tablet">
 						<div class="footer__links"><h2>
 		            <span class="footer-link-label">INFORMATION</span>
-					<button class="accordion__heading accordion__heading--footer" aria-expanded="true" aria-disabled="true" id="accordion6b23f267e5c20id" aria-controls="sect6b23f267e5c20">INFORMATION
+					<button class="accordion__heading accordion__heading--footer" aria-expanded="true" aria-disabled="true" id="accordion6b2413442c46bid" aria-controls="sect6b2413442c46b">INFORMATION
 					<svg aria-hidden="true" class="accordion__icon accordion__icon__plus" width="52px" height="52px" viewBox="0 0 52 52" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 						<title>plus_icon</title>
 						<g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
@@ -486,11 +486,11 @@ var MyAjax = {"ajaxurl":"https://www.purdue.edu/operations/police/wp-admin/admin
 						</g>
 					</svg>
 					</button>
-				</h2><ul class="accordion__content--footer" id="sect6b23f267e5c20" aria-labelledby="accordion6b23f267e5c20id"><li><a href="https://www.purdue.edu/vpec/">Ethics and Compliance</a></li><li><a href="https://events.purdue.edu/">Events</a></li><li><a href="https://giving.purdue.edu/west-lafayette/?appealcode=21008">Give</a></li><li><a href="https://www.purdue.edu/surplus/lost-and-found/Index.html">Lost and Found</a></li><li><a href="https://www.purdue.edu/engagement/">Office of Engagement</a></li><li><a href="https://www.purdue.edu/president/">President</a></li><li><a href="https://www.purdue.edu/treasurer/finance/bursar-office/tuition/tuition-calculator/">Tuition Calculator</a></li></ul></div>						</div>
+				</h2><ul class="accordion__content--footer" id="sect6b2413442c46b" aria-labelledby="accordion6b2413442c46bid"><li><a href="https://www.purdue.edu/vpec/">Ethics and Compliance</a></li><li><a href="https://events.purdue.edu/">Events</a></li><li><a href="https://giving.purdue.edu/west-lafayette/?appealcode=21008">Give</a></li><li><a href="https://www.purdue.edu/surplus/lost-and-found/Index.html">Lost and Found</a></li><li><a href="https://www.purdue.edu/engagement/">Office of Engagement</a></li><li><a href="https://www.purdue.edu/president/">President</a></li><li><a href="https://www.purdue.edu/treasurer/finance/bursar-office/tuition/tuition-calculator/">Tuition Calculator</a></li></ul></div>						</div>
 						<div class="column is-one-quarter-desktop is-full-tablet">
 						<div class="footer__links"><h2>
 		            <span class="footer-link-label">RESOURCES</span>
-					<button class="accordion__heading accordion__heading--footer" aria-expanded="true" aria-disabled="true" id="accordion6b23f267e5cb3id" aria-controls="sect6b23f267e5cb3">RESOURCES
+					<button class="accordion__heading accordion__heading--footer" aria-expanded="true" aria-disabled="true" id="accordion6b2413442c4e1id" aria-controls="sect6b2413442c4e1">RESOURCES
 					<svg aria-hidden="true" class="accordion__icon accordion__icon__plus" width="52px" height="52px" viewBox="0 0 52 52" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 						<title>plus_icon</title>
 						<g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
@@ -502,11 +502,11 @@ var MyAjax = {"ajaxurl":"https://www.purdue.edu/operations/police/wp-admin/admin
 						</g>
 					</svg>
 					</button>
-				</h2><ul class="accordion__content--footer" id="sect6b23f267e5cb3" aria-labelledby="accordion6b23f267e5cb3id"><li><a href="https://www.purdue.edu/boilerconnect/">BoilerConnect</a></li><li><a href="https://purdue.brightspace.com/">Brightspace</a></li><li><a href="https://www.purdue.edu/purdue/current_students/index.php">Current Students</a></li><li><a href="https://www.purdue.edu/purdue/faculty_staff/index.php">Faculty and Staff</a></li><li><a href="https://mypurdue.purdue.edu/">myPurdue</a></li><li><a href="https://portal.office.com/">Office 365</a></li><li><a href="https://one.purdue.edu/">OneCampus Portal</a></li><li><a href="https://outlook.office.com/">Outlook</a></li></ul></div>						</div>
+				</h2><ul class="accordion__content--footer" id="sect6b2413442c4e1" aria-labelledby="accordion6b2413442c4e1id"><li><a href="https://www.purdue.edu/boilerconnect/">BoilerConnect</a></li><li><a href="https://purdue.brightspace.com/">Brightspace</a></li><li><a href="https://www.purdue.edu/purdue/current_students/index.php">Current Students</a></li><li><a href="https://www.purdue.edu/purdue/faculty_staff/index.php">Faculty and Staff</a></li><li><a href="https://mypurdue.purdue.edu/">myPurdue</a></li><li><a href="https://portal.office.com/">Office 365</a></li><li><a href="https://one.purdue.edu/">OneCampus Portal</a></li><li><a href="https://outlook.office.com/">Outlook</a></li></ul></div>						</div>
 						<div class="column is-one-quarter-desktop is-full-tablet">
 						<div class="footer__links"><h2>
 		            <span class="footer-link-label">COMMUNICATION</span>
-					<button class="accordion__heading accordion__heading--footer" aria-expanded="true" aria-disabled="true" id="accordion6b23f267e5d38id" aria-controls="sect6b23f267e5d38">COMMUNICATION
+					<button class="accordion__heading accordion__heading--footer" aria-expanded="true" aria-disabled="true" id="accordion6b2413442c552id" aria-controls="sect6b2413442c552">COMMUNICATION
 					<svg aria-hidden="true" class="accordion__icon accordion__icon__plus" width="52px" height="52px" viewBox="0 0 52 52" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 						<title>plus_icon</title>
 						<g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
@@ -518,7 +518,7 @@ var MyAjax = {"ajaxurl":"https://www.purdue.edu/operations/police/wp-admin/admin
 						</g>
 					</svg>
 					</button>
-				</h2><ul class="accordion__content--footer" id="sect6b23f267e5d38" aria-labelledby="accordion6b23f267e5d38id"><li><a href="https://www.purdue.edu/ehps/police/statistics-policies/security-reports.php">Annual Security Report</a></li><li><a href="https://www.purdue.edu/physicalfacilities/construction/">Construction</a></li><li><a href="https://www.purdue.edu/emergency/">Emergency</a></li><li><a href="https://www.it.purdue.edu/">Information Technology</a></li><li><a href="https://marcom.purdue.edu/">Marketing and Communications</a></li><li><a href="https://www.purdue.edu/newsroom/">Purdue News</a></li><li><a href="https://www.purdue.edu/hotline/">Purdue Hotline</a></li><li><a href="https://www.purdue.edu/ehps/police/timely-warnings/">Timely Warnings</a></li></ul></div>						</div>
+				</h2><ul class="accordion__content--footer" id="sect6b2413442c552" aria-labelledby="accordion6b2413442c552id"><li><a href="https://www.purdue.edu/ehps/police/statistics-policies/security-reports.php">Annual Security Report</a></li><li><a href="https://www.purdue.edu/physicalfacilities/construction/">Construction</a></li><li><a href="https://www.purdue.edu/emergency/">Emergency</a></li><li><a href="https://www.it.purdue.edu/">Information Technology</a></li><li><a href="https://marcom.purdue.edu/">Marketing and Communications</a></li><li><a href="https://www.purdue.edu/newsroom/">Purdue News</a></li><li><a href="https://www.purdue.edu/hotline/">Purdue Hotline</a></li><li><a href="https://www.purdue.edu/ehps/police/timely-warnings/">Timely Warnings</a></li></ul></div>						</div>
 					</div>
 				</div>
 			</div>
@@ -576,8 +576,8 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
 </body>
 </html>
 
-<!-- Dynamic page generated in 0.214 seconds. -->
-<!-- Cached page generated by WP-Super-Cache on 2026-12-17 14:32:07 -->
+<!-- Dynamic page generated in 0.515 seconds. -->
+<!-- Cached page generated by WP-Super-Cache on 2026-12-17 16:52:20 -->
 
 <!-- Compression = gzip -->
 <!-- super cache -->
