@@ -74,7 +74,7 @@ var fromPHP = {"pluginUrl":"https://www.purdue.edu/operations/police/wp-content/
 </script>
 <script id="wp-post-modal-js" src="https://www.purdue.edu/operations/police/wp-content/plugins/wordpress-post-modal/public/js/wp-post-modal-public.js?ver=1.0.0"></script>
 <script id="ai-js-js-extra">
-var MyAjax = {"ajaxurl":"https://www.purdue.edu/operations/police/wp-admin/admin-ajax.php","security":"06a9703109"};
+var MyAjax = {"ajaxurl":"https://www.purdue.edu/operations/police/wp-admin/admin-ajax.php","security":"37a098829f"};
 //# sourceURL=ai-js-js-extra
 </script>
 <script id="ai-js-js" src="https://www.purdue.edu/operations/police/wp-content/plugins/advanced-iframe/js/ai.min.js?ver=1"></script>
@@ -458,7 +458,7 @@ var MyAjax = {"ajaxurl":"https://www.purdue.edu/operations/police/wp-admin/admin
 						<div class="column is-one-quarter-desktop is-full-tablet">
 							<div class="footer__links"><h2>
 		            <span class="footer-link-label">EXPLORE</span>
-					<button class="accordion__heading accordion__heading--footer" aria-expanded="true" aria-disabled="true" id="accordion6b2413442c3e3id" aria-controls="sect6b2413442c3e3">EXPLORE
+					<button class="accordion__heading accordion__heading--footer" aria-expanded="true" aria-disabled="true" id="accordion6b29495abb44fid" aria-controls="sect6b29495abb44f">EXPLORE
 					<svg aria-hidden="true" class="accordion__icon accordion__icon__plus" width="52px" height="52px" viewBox="0 0 52 52" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 						<title>plus_icon</title>
 						<g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
@@ -470,11 +470,11 @@ var MyAjax = {"ajaxurl":"https://www.purdue.edu/operations/police/wp-admin/admin
 						</g>
 					</svg>
 					</button>
-				</h2><ul class="accordion__content--footer" id="sect6b2413442c3e3" aria-labelledby="accordion6b2413442c3e3id"><li><a href="https://www.purdue.edu/campus-map/">West Lafayette Map</a></li><li><a href="https://www.purdue.edu/purdue/careers/index.php">Careers</a></li><li><a href="https://www.purdue.edu/hr/CHL/">Center for Healthy Living</a></li><li><a href="https://www.purdue.edu/home/colleges_schools/">Colleges and Schools</a></li><li><a href="https://www.purdue.edu/directory/">Directory</a></li><li><a href="https://www.purdue.edu/purdue/commercialization/index.php">Entrepreneurship and Commercialization</a></li><li><a href="https://www.purdue.edu/hr/">Human Resources</a></li><li><a href="https://www.lib.purdue.edu/">Libraries</a></li></ul></div>						</div>
+				</h2><ul class="accordion__content--footer" id="sect6b29495abb44f" aria-labelledby="accordion6b29495abb44fid"><li><a href="https://www.purdue.edu/campus-map/">West Lafayette Map</a></li><li><a href="https://www.purdue.edu/purdue/careers/index.php">Careers</a></li><li><a href="https://www.purdue.edu/hr/CHL/">Center for Healthy Living</a></li><li><a href="https://www.purdue.edu/home/colleges_schools/">Colleges and Schools</a></li><li><a href="https://www.purdue.edu/directory/">Directory</a></li><li><a href="https://www.purdue.edu/purdue/commercialization/index.php">Entrepreneurship and Commercialization</a></li><li><a href="https://www.purdue.edu/hr/">Human Resources</a></li><li><a href="https://www.lib.purdue.edu/">Libraries</a></li></ul></div>						</div>
 						<div class="column is-one-quarter-desktop is-full-tablet">
 						<div class="footer__links"><h2>
 		            <span class="footer-link-label">INFORMATION</span>
-					<button class="accordion__heading accordion__heading--footer" aria-expanded="true" aria-disabled="true" id="accordion6b2413442c46bid" aria-controls="sect6b2413442c46b">INFORMATION
+					<button class="accordion__heading accordion__heading--footer" aria-expanded="true" aria-disabled="true" id="accordion6b29495abb501id" aria-controls="sect6b29495abb501">INFORMATION
 					<svg aria-hidden="true" class="accordion__icon accordion__icon__plus" width="52px" height="52px" viewBox="0 0 52 52" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 						<title>plus_icon</title>
 						<g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
@@ -486,11 +486,11 @@ var MyAjax = {"ajaxurl":"https://www.purdue.edu/operations/police/wp-admin/admin
 						</g>
 					</svg>
 					</button>
-				</h2><ul class="accordion__content--footer" id="sect6b2413442c46b" aria-labelledby="accordion6b2413442c46bid"><li><a href="https://www.purdue.edu/vpec/">Ethics and Compliance</a></li><li><a href="https://events.purdue.edu/">Events</a></li><li><a href="https://giving.purdue.edu/west-lafayette/?appealcode=21008">Give</a></li><li><a href="https://www.purdue.edu/surplus/lost-and-found/Index.html">Lost and Found</a></li><li><a href="https://www.purdue.edu/engagement/">Office of Engagement</a></li><li><a href="https://www.purdue.edu/president/">President</a></li><li><a href="https://www.purdue.edu/treasurer/finance/bursar-office/tuition/tuition-calculator/">Tuition Calculator</a></li></ul></div>						</div>
+				</h2><ul class="accordion__content--footer" id="sect6b29495abb501" aria-labelledby="accordion6b29495abb501id"><li><a href="https://www.purdue.edu/vpec/">Ethics and Compliance</a></li><li><a href="https://events.purdue.edu/">Events</a></li><li><a href="https://giving.purdue.edu/west-lafayette/?appealcode=21008">Give</a></li><li><a href="https://www.purdue.edu/surplus/lost-and-found/Index.html">Lost and Found</a></li><li><a href="https://www.purdue.edu/engagement/">Office of Engagement</a></li><li><a href="https://www.purdue.edu/president/">President</a></li><li><a href="https://www.purdue.edu/treasurer/finance/bursar-office/tuition/tuition-calculator/">Tuition Calculator</a></li></ul></div>						</div>
 						<div class="column is-one-quarter-desktop is-full-tablet">
 						<div class="footer__links"><h2>
 		            <span class="footer-link-label">RESOURCES</span>
-					<button class="accordion__heading accordion__heading--footer" aria-expanded="true" aria-disabled="true" id="accordion6b2413442c4e1id" aria-controls="sect6b2413442c4e1">RESOURCES
+					<button class="accordion__heading accordion__heading--footer" aria-expanded="true" aria-disabled="true" id="accordion6b29495abb5b7id" aria-controls="sect6b29495abb5b7">RESOURCES
 					<svg aria-hidden="true" class="accordion__icon accordion__icon__plus" width="52px" height="52px" viewBox="0 0 52 52" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 						<title>plus_icon</title>
 						<g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
@@ -502,11 +502,11 @@ var MyAjax = {"ajaxurl":"https://www.purdue.edu/operations/police/wp-admin/admin
 						</g>
 					</svg>
 					</button>
-				</h2><ul class="accordion__content--footer" id="sect6b2413442c4e1" aria-labelledby="accordion6b2413442c4e1id"><li><a href="https://www.purdue.edu/boilerconnect/">BoilerConnect</a></li><li><a href="https://purdue.brightspace.com/">Brightspace</a></li><li><a href="https://www.purdue.edu/purdue/current_students/index.php">Current Students</a></li><li><a href="https://www.purdue.edu/purdue/faculty_staff/index.php">Faculty and Staff</a></li><li><a href="https://mypurdue.purdue.edu/">myPurdue</a></li><li><a href="https://portal.office.com/">Office 365</a></li><li><a href="https://one.purdue.edu/">OneCampus Portal</a></li><li><a href="https://outlook.office.com/">Outlook</a></li></ul></div>						</div>
+				</h2><ul class="accordion__content--footer" id="sect6b29495abb5b7" aria-labelledby="accordion6b29495abb5b7id"><li><a href="https://www.purdue.edu/boilerconnect/">BoilerConnect</a></li><li><a href="https://purdue.brightspace.com/">Brightspace</a></li><li><a href="https://www.purdue.edu/purdue/current_students/index.php">Current Students</a></li><li><a href="https://www.purdue.edu/purdue/faculty_staff/index.php">Faculty and Staff</a></li><li><a href="https://mypurdue.purdue.edu/">myPurdue</a></li><li><a href="https://portal.office.com/">Office 365</a></li><li><a href="https://one.purdue.edu/">OneCampus Portal</a></li><li><a href="https://outlook.office.com/">Outlook</a></li></ul></div>						</div>
 						<div class="column is-one-quarter-desktop is-full-tablet">
 						<div class="footer__links"><h2>
 		            <span class="footer-link-label">COMMUNICATION</span>
-					<button class="accordion__heading accordion__heading--footer" aria-expanded="true" aria-disabled="true" id="accordion6b2413442c552id" aria-controls="sect6b2413442c552">COMMUNICATION
+					<button class="accordion__heading accordion__heading--footer" aria-expanded="true" aria-disabled="true" id="accordion6b29495abb627id" aria-controls="sect6b29495abb627">COMMUNICATION
 					<svg aria-hidden="true" class="accordion__icon accordion__icon__plus" width="52px" height="52px" viewBox="0 0 52 52" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 						<title>plus_icon</title>
 						<g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
@@ -518,7 +518,7 @@ var MyAjax = {"ajaxurl":"https://www.purdue.edu/operations/police/wp-admin/admin
 						</g>
 					</svg>
 					</button>
-				</h2><ul class="accordion__content--footer" id="sect6b2413442c552" aria-labelledby="accordion6b2413442c552id"><li><a href="https://www.purdue.edu/ehps/police/statistics-policies/security-reports.php">Annual Security Report</a></li><li><a href="https://www.purdue.edu/physicalfacilities/construction/">Construction</a></li><li><a href="https://www.purdue.edu/emergency/">Emergency</a></li><li><a href="https://www.it.purdue.edu/">Information Technology</a></li><li><a href="https://marcom.purdue.edu/">Marketing and Communications</a></li><li><a href="https://www.purdue.edu/newsroom/">Purdue News</a></li><li><a href="https://www.purdue.edu/hotline/">Purdue Hotline</a></li><li><a href="https://www.purdue.edu/ehps/police/timely-warnings/">Timely Warnings</a></li></ul></div>						</div>
+				</h2><ul class="accordion__content--footer" id="sect6b29495abb627" aria-labelledby="accordion6b29495abb627id"><li><a href="https://www.purdue.edu/ehps/police/statistics-policies/security-reports.php">Annual Security Report</a></li><li><a href="https://www.purdue.edu/physicalfacilities/construction/">Construction</a></li><li><a href="https://www.purdue.edu/emergency/">Emergency</a></li><li><a href="https://www.it.purdue.edu/">Information Technology</a></li><li><a href="https://marcom.purdue.edu/">Marketing and Communications</a></li><li><a href="https://www.purdue.edu/newsroom/">Purdue News</a></li><li><a href="https://www.purdue.edu/hotline/">Purdue Hotline</a></li><li><a href="https://www.purdue.edu/ehps/police/timely-warnings/">Timely Warnings</a></li></ul></div>						</div>
 					</div>
 				</div>
 			</div>
@@ -559,7 +559,7 @@ var siteHomeURL = "https:\/\/www.purdue.edu\/operations\/police"
 <script id="purdueBrand-mainscript-js" src="https://www.purdue.edu/operations/police/wp-content/themes/purdue-home-theme/build/app.js?ver=0d1363573b2719cae8ff"></script>
 <script id="glide.esm-js" src="https://www.purdue.edu/operations/police/wp-content/themes/purdue-home-theme/build/common/glide.esm.js?ver=2304a3880a35410e9484"></script>
 <script id="wp-accessibility-js-extra">
-var wpa = {"skiplinks":{"enabled":false,"output":""},"target":"","tabindex":"","underline":{"enabled":false,"target":"a"},"videos":"","dir":"ltr","viewport":"1","lang":"en-US","titles":"1","labels":"1","wpalabels":{"s":"Search","author":"Name","email":"Email","url":"Website","comment":"Comment"},"alt":"","altSelector":".hentry img[alt]:not([alt=\"\"]), .comment-content img[alt]:not([alt=\"\"]), #content img[alt]:not([alt=\"\"]),.entry-content img[alt]:not([alt=\"\"])","current":"","errors":"","tracking":"","ajaxurl":"https://www.purdue.edu/operations/police/wp-admin/admin-ajax.php","security":"91d88a4509","action":"wpa_stats_action","url":"https://www.purdue.edu/operations/police/statistics-policies/","post_id":"721","continue":"","pause":"Pause video","play":"Play video","restUrl":"https://www.purdue.edu/operations/police/wp-json/wp/v2/media","restNonce":"4731490ae2","ldType":"","ldHome":"https://www.purdue.edu/operations/police","ldText":"\u003Cspan class=\"dashicons dashicons-media-text\" aria-hidden=\"true\"\u003E\u003C/span\u003E\u003Cspan class=\"screen-reader\"\u003ELong Description\u003C/span\u003E"};
+var wpa = {"skiplinks":{"enabled":false,"output":""},"target":"","tabindex":"","underline":{"enabled":false,"target":"a"},"videos":"","dir":"ltr","viewport":"1","lang":"en-US","titles":"1","labels":"1","wpalabels":{"s":"Search","author":"Name","email":"Email","url":"Website","comment":"Comment"},"alt":"","altSelector":".hentry img[alt]:not([alt=\"\"]), .comment-content img[alt]:not([alt=\"\"]), #content img[alt]:not([alt=\"\"]),.entry-content img[alt]:not([alt=\"\"])","current":"","errors":"","tracking":"","ajaxurl":"https://www.purdue.edu/operations/police/wp-admin/admin-ajax.php","security":"b7a3fd6319","action":"wpa_stats_action","url":"https://www.purdue.edu/operations/police/statistics-policies/","post_id":"721","continue":"","pause":"Pause video","play":"Play video","restUrl":"https://www.purdue.edu/operations/police/wp-json/wp/v2/media","restNonce":"34fa373292","ldType":"","ldHome":"https://www.purdue.edu/operations/police","ldText":"\u003Cspan class=\"dashicons dashicons-media-text\" aria-hidden=\"true\"\u003E\u003C/span\u003E\u003Cspan class=\"screen-reader\"\u003ELong Description\u003C/span\u003E"};
 //# sourceURL=wp-accessibility-js-extra
 </script>
 <script data-wp-strategy="defer" defer id="wp-accessibility-js" src="https://www.purdue.edu/operations/police/wp-content/plugins/wp-accessibility/js/wp-accessibility.min.js?ver=2.4.5"></script>
@@ -576,8 +576,8 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
 </body>
 </html>
 
-<!-- Dynamic page generated in 0.515 seconds. -->
-<!-- Cached page generated by WP-Super-Cache on 2026-12-17 16:52:20 -->
+<!-- Dynamic page generated in 0.500 seconds. -->
+<!-- Cached page generated by WP-Super-Cache on 2026-12-21 15:44:26 -->
 
 <!-- Compression = gzip -->
 <!-- super cache -->
